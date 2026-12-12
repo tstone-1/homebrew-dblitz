@@ -1,9 +1,9 @@
 cask "dblitz" do
   arch arm: "aarch64", intel: "x64"
 
-  version "26.12.2"
-  sha256 arm:   "1fda82729eea36aefc18a2c244aa90de1a9493669c343f188ac8a87595d66607",
-         intel: "5387f3e81205454ce9a6546c6d1364c04c6ab0726eb5255539e44f0d564d8687"
+  version "26.12.3"
+  sha256 arm:   "9bc040051a9e0c966ddff0eeabed81b6b096a5ad928a72874d4c4d2d205d22b8",
+         intel: "3fc3fde5b829c2609a26c00ea846581cab6545959fc77da2c5700354855218c5"
 
   url "https://github.com/tstone-1/dblitz/releases/download/v#{version}/dblitz_#{version}_#{arch}.dmg"
   name "dblitz"
